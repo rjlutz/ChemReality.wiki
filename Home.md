@@ -60,6 +60,7 @@ In addition to developing AR molecule viewing apps for mobile devices, we have d
 More information about the development of MR. Mol can be found by clicking [http://wiki.ggc.edu/images/1/19/MR.Mol.pdf here].
 
 Click [here](https://www.youtube.com/watch?v=Cz63zpPNqq0&feature=youtu.be) to watch a short DEMO of MR. Mol.
+
 Click [here](https://www.youtube.com/watch?v=jKOSqb6_HIU&feature=youtu.be) to watch a longer DEMO of MR. Mol.
 
 ## Publications
