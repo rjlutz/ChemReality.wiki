@@ -1,8 +1,5 @@
-__NOTOC__
+<img src="/assets/images/ARChemLogo.png">
 
-[[File:ARChemLogo.png|center|350x350px]]
-
-<img src="ARChemLogo.png">
 ![](/assets/images/ARChemLogo.png)
 
 <h1><center>Augmented Reality (AR) Experiences in Chemistry</center></h1>
