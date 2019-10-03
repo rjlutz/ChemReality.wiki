@@ -2,6 +2,8 @@ __NOTOC__
 
 [[File:ARChemLogo.png|center|350x350px]]
 
+![Tux, the Linux mascot](/assets/images/ARChemLogo.png)
+
 <h1><center>Augmented Reality (AR) Experiences in Chemistry</center></h1>
 
 === The need for AR in the classroom ===
